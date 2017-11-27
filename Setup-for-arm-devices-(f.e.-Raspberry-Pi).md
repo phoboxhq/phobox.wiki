@@ -3,11 +3,11 @@ Phobox is deployed as a simple jar file with all requirements in it. Just the Ja
 ### Install java
 1. Download [JRE 8+ for Linux ARM 32 Hard Float](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) an put the file to the Pi
 2. Extract the tar.gz file
-3. Install java described like [here](http://www.rpiblog.com/2014/03/installing-oracle-jdk-8-on-raspberry-pi.html)
+3. Install java as described [here](http://www.rpiblog.com/2014/03/installing-oracle-jdk-8-on-raspberry-pi.html)
 
 ### Install JavaFX files
 1. Download [JavaFX Embedded SDK armv6 hard float](http://gluonhq.com/products/mobile/javafxports/get/)
-2. Extract the files and copy them to your java directory described like [here](http://docs.gluonhq.com/javafxports/#_embedded)
+2. Extract the files and copy them to your java directory as described [here](http://docs.gluonhq.com/javafxports/#_embedded)
 
 ### Download phobox and run it
 1. Download [phobox zip file](https://github.com/Milchreis/phobox/archive/master.zip) and put it on raspberry pi
