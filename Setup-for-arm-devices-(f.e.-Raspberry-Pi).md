@@ -12,4 +12,4 @@ Phobox is deployed as a simple jar file with all requirements in it. Just the Ja
 ### Download phobox and run it
 1. Download [phobox zip file](https://github.com/Milchreis/phobox/archive/master.zip) and put it on raspberry pi
 2. Extract zip file
-3. Run with: java -jar phobox/bin/phobox.VERSION.jar -nw
+3. Run with: `java -jar phobox/bin/phobox.VERSION.jar -nw`
