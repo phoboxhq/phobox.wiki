@@ -13,4 +13,8 @@ The following diagram shows the simplified setup for phobox and a raspberry pi. 
   * execute on the raspberry`wget https://github.com/phoboxhq/phobox-packaging/raw/master/phobox-on-raspberry-pi.sh`
 3. Run the script `bash phobox-on-raspberry-pi.sh`
 
-The startup on a RPi 2 takes ~3-4 minutes, please be patient. After that phobox runs smooth.
+The startup on a RPi takes a while, please be patient. After that phobox runs smooth.
+
+* Startup on Raspberry Pi 2 ~3-4 minutes
+* Startup on Raspberry Pi 3 ~2 minutes
+* Startup on Raspberry P 4 -> I don't have this device 😥
