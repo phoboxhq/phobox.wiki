@@ -15,6 +15,6 @@ The following diagram shows the simplified setup for phobox and a raspberry pi. 
 
 The startup on a RPi takes a while, please be patient. After that phobox runs smooth.
 
-* Startup on Raspberry Pi 2 ~3-4 minutes
-* Startup on Raspberry Pi 3 ~2 minutes
-* Startup on Raspberry P 4 -> I don't have this device 😥
+* Startup on RPi 2 -> ~3-4 minutes
+* Startup on RPi 3 -> ~2 minutes
+* Startup on RPi 4 -> I don't have this device 😥
