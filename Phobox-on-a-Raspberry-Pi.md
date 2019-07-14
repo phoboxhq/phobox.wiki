@@ -10,8 +10,9 @@ The following diagram shows the simplified setup for phobox and a raspberry pi. 
 
 1. Get a RPi and install the latest rasbian
 2. Get the phobox installation script in the raspberry pi: 
-  * execute on the raspberry`wget https://github.com/phoboxhq/phobox-packaging/raw/master/phobox-on-raspberry-pi.sh`
-3. Run the script `bash phobox-on-raspberry-pi.sh`
+   * execute on raspberry `wget https://github.com/phoboxhq/phobox-packaging/raw/master/phobox-on-raspberry-pi.sh`
+3. Run the script:
+   * execute on raspberry `bash phobox-on-raspberry-pi.sh`
 
 The startup on a RPi takes a while, please be patient. After that phobox runs smooth.
 
