@@ -9,7 +9,7 @@ Synology NAS systems supports docker and provides an easy UI. In that way you ca
 
 ![download-image](https://github.com/phoboxhq/phobox/blob/master/screenshots/choose-image.png?raw=true)
 
- * Now, open the image section and first click on "phobox:latest" and second on "launch"
+ * Now, open the image section and first click on "phobox:latest" and second on "Launch"
  * Choose a name for the container (f.e. "phobox")
  * Open the "advanced settings"
  * Set "Enable auto-restart"
@@ -18,7 +18,7 @@ Synology NAS systems supports docker and provides an easy UI. In that way you ca
 
 ![download-image](https://github.com/phoboxhq/phobox/blob/master/screenshots/setup-container.png?raw=true)
 
- * Click "apply" to confirm the settings
+ * Click "Apply" to confirm the settings
  * Click "Next" and "Apply" the summary
 
 Now a docker container with phobox is running on your Synology NAS. You can access phobox on a webbrowser. Use the NAS IP address and the selected port to open it (f. e. 
