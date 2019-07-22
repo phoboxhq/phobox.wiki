@@ -14,7 +14,7 @@ Synology NAS systems supports docker and provides an easy UI. In that way you ca
  * Open the "advanced settings"
  * Set "Enable auto-restart"
  * To setup your photo storage path click on "Volume" and "Add Folder". Choose an existing photo directory or create new one. The "mount path" has to be "/src/phobox"
- * Phobox runs on port 8080. If you want to change it, open "Port Settings" and change "Auto" on Local port to your favorite one.
+ * Phobox runs on port 8080. If you want to change it, open "Port Settings" and change "Auto" under "Local port" to your favorite one.
 
 ![download-image](https://github.com/phoboxhq/phobox/blob/master/screenshots/setup-container.png?raw=true)
 
