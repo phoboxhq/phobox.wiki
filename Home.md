@@ -7,6 +7,7 @@
 
 ## Frequently Asked Questions
 * Import FAQ
+* Configuration FAQ
 
 ## Configuration
 * [Explaining configuration files](https://github.com/phoboxhq/phobox/wiki/Configuration)
