@@ -6,8 +6,8 @@
 * [Blog](https://phoboxhq.github.io/blog/)
 
 ## Frequently Asked Questions
-* Import FAQ
-* Configuration FAQ
+* [Import FAQ](https://github.com/phoboxhq/phobox/wiki/Import-FAQ)
+* [Configuration FAQ](https://github.com/phoboxhq/phobox/wiki/Configuration-FAQ)
 
 ## Configuration
 * [Explaining configuration files](https://github.com/phoboxhq/phobox/wiki/Configuration)
