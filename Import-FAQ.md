@@ -6,3 +6,6 @@ SHA1 is used as a hash code algorithm. The collision probability (= different fi
 
 ## Is a JPG image different from the same RAW file for import?
 Yes, the system does not analyze the image itself. It generates the hash code from the bytes of the specified file. If you change the EXIF data of an image and re-import the original file, Phobox does not recognize the files as identical because the changed EXIF data occurs in changed bytes.
+
+## What happens when different images with the same name are imported into the same directory?
+Phobox detects the conflict, but cannot solve it at the moment. For this reason, it moves the following conflicting images to the `unsorted directory`. To avoid this behavior, you should change your import format to a more specific path (possibly more subdirectories with timestamps).
