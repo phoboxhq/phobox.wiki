@@ -1,6 +1,6 @@
 This article should explain the Phobox directory in your photo storage directory.
 
-### directory structure
+## the directory structure
 ```
 /your-photo-storage-path/phobox
 |-- approval                         here place JPG files, which imported later in approval view
