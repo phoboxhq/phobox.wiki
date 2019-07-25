@@ -1,8 +1,8 @@
-# What happens if you import a picture twice?
+## What happens if you import a picture twice?
 The import process creates a hash code for each image. This code is (almost) unique for each image. If the system recognizes an identical hash, it knows that the image has already been imported, regardless of file name and directory. In this way, the "new" identical image is deleted from the import directory.
 
-# Which hash algorithm is used to recognize identical images?
+## Which hash algorithm is used to recognize identical images?
 SHA1 is used as a hash code algorithm. The collision probability (= different files with the same hash) depends on the number of files. For example, if you have 9 billion files, the collision probability is ~2.77×10-29. It's very small.
 
-# Is a JPG image different from the same RAW file for import?
+## Is a JPG image different from the same RAW file for import?
 Yes, the system does not analyze the image itself. It generates the hash code from the bytes of the specified file. If you change the EXIF data of an image and re-import the original file, Phobox does not recognize the files as identical because the changed EXIF data occurs in changed bytes.
