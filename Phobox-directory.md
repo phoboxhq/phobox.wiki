@@ -1,0 +1,1 @@
+This article should explain the Phobox directory in your photo storage directory.
