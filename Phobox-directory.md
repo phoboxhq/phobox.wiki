@@ -12,7 +12,7 @@ This article should explain the Phobox directory in your photo storage directory
 |-- phobox.log.2019-07-20.0.gz       older log-files are compressed.
 |-- ...                              Each file older than 5 days will be deleted
 |-- phobox.mv.db                     this is the database for all metadata information
-|-- phobox.yaml                      this is your configuration for this photo storage
+`-- phobox.yaml                      this is your configuration for this photo storage
 ```
 
 ## The approval directory
