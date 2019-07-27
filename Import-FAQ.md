@@ -9,3 +9,9 @@ Yes, the system does not analyze the image itself. It generates the hash code fr
 
 ## What happens when different images with the same name are imported into the same directory?
 Phobox detects the conflict, but cannot solve it at the moment. For this reason, it moves the following conflicting images to the `unsorted directory`. To avoid this behavior, you should change your import format to a more specific path (possibly more subdirectories with timestamps).
+
+## How does the watch directory work?
+The `watch directory` is optional. You can use it if you want to import your images automatically from another directory than the import directory. Phobox monitors the specified directory and automatically moves all found image files to the Phobox import directory. The default import for these files is started there. Note that the files are moved from the watch directory. This means that the files do not remain in the specified directory.
+
+
+
