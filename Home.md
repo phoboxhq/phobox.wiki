@@ -12,7 +12,7 @@
 
 ## Configuration
 * [Configuration files explained](https://github.com/phoboxhq/phobox/wiki/Configuration)
-* [Import format explained](https://github.com/phoboxhq/phobox/wiki/Import-FAQ#how-i-can-change-the-import-format)
+* [Import formatter explained](https://github.com/phoboxhq/phobox/wiki/Import-FAQ#how-i-can-change-the-import-format)
 
 ## Installation guides
 * [Raspberry PI](https://github.com/phoboxhq/phobox/wiki/Phobox-on-a-Raspberry-Pi)
