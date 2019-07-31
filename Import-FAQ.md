@@ -25,7 +25,7 @@ Use static paths and/or markers for a dynamic import path as you need.
 | %Y         | Sets the year from creation date                                       | 2019          |
 | %M         | Sets the month from creation date                                      | 12            |
 | %D         | Sets the day from creation date                                        | 24            |
-| %CAM       | Sets the camera manufacture and model                                  | Canon 6D      |
+| %CAM       | Sets the camera manufacture and model                                  | Canon EOS 6D  |
 | %FILE_TYPE | Sets the file type in upper case                                       | JPG           |
-| %AUTHOR    | Sets the author from EXIF data                                         | Jimmy Johnson |
+| %ARTIST    | Sets the author from EXIF data                                         | Jimmy Johnson |
 | %IS_RAW    | If its a RAW file the marks is filled with "RAW", otherwise it's empty | RAW           |
