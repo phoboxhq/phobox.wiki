@@ -17,10 +17,15 @@ The `watch directory` is optional. You can use it if you want to import your ima
 Start phobox and open it up. Now you navigate to `settings` and there you can change the format.
 
 Use static paths and/or markers for a dynamic import path as you need.
-Here are all markers
-* %Y   Year from creation Date   f.e. 2018
-* %M
-* %D
-* %CAM         Sets the camera model Name
-* %FILE_TYPE
-* %IS_RAW
+
+**Available marker**
+
+| Marker     | Description                                                            | Example       |
+|------------|------------------------------------------------------------------------|---------------|
+| %Y         | Sets the year from creation date                                       | 2019          |
+| %M         | Sets the month from creation date                                      | 12            |
+| %D         | Sets the day from creation date                                        | 24            |
+| %CAM       | Sets the camera manufacture and model                                  | Canon 6D      |
+| %FILE_TYPE | Sets the file type in upper case                                       | JPG           |
+| %AUTHOR    | Sets the author from EXIF data                                         | Jimmy Johnson |
+| %IS_RAW    | If its a RAW file the marks is filled with "RAW", otherwise it's empty | RAW           |
