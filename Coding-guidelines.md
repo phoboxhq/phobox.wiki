@@ -9,6 +9,7 @@
 * Use CamelCase-Convenion
 
 ## General stuff
+* Use english for code, comments and commit messages.
 * Do not leave any unused import statements behind.
 * Please run all tests before committing code, and only commit when everything is green.
 * Do not commit commented out code.
