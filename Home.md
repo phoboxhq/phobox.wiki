@@ -17,3 +17,6 @@
 ## Installation guides
 * [Raspberry PI](https://github.com/phoboxhq/phobox/wiki/Phobox-on-a-Raspberry-Pi)
 * [Synology NAS](https://github.com/phoboxhq/phobox/wiki/Phobox-on-Synology-NAS)
+
+## Contribution
+* [Coding guidelines](https://github.com/phoboxhq/phobox/wiki/Coding-guidelines)
