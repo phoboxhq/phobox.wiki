@@ -29,3 +29,6 @@ Use static paths and/or markers for a dynamic import path as you need.
 | %FILE_TYPE | Sets the file type in upper case                                       | JPG           |
 | %ARTIST    | Sets the author from EXIF data                                         | Jimmy Johnson |
 | %IS_RAW    | If its a RAW file the marks is filled with "RAW", otherwise it's empty | RAW           |
+
+## What happens when the file not contains the a marker?
+If phobox can not read a marker the picture is moved to the `unsorted directory`. Now you have to manually sort the files. 
