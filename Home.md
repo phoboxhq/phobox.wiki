@@ -11,7 +11,7 @@
 * [Phobox directory explained](https://github.com/phoboxhq/phobox/wiki/Phobox-directory)
 
 ## Configuration
-* [Configuration files explained](https://github.com/phoboxhq/phobox/wiki/Configuration)
+* [Configuration files explained](https://github.com/phoboxhq/phobox/wiki/Configuration-files)
 * [Import formatter explained](https://github.com/phoboxhq/phobox/wiki/Import-FAQ#how-i-can-change-the-import-format)
 
 ## Installation guides
